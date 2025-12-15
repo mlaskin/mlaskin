@@ -1,10 +1,18 @@
-- 👋 Hi, I’m @mlaskin
-- 👀 I’m interested in Senior Leadership roles in Software Development and Professional Services organizations
-- 🌱 I’m currently learning AWS Solution Architect and Cisco DevNet
-- 💞️ I’m looking to collaborate on driving the business of IT to be more automated with greater visibility and success metrics
-- 📫 How to reach me https://www.linkedin.com/in/mike-laskin/
+## Tablet Math (Algebra 2 + Geometry)
 
-<!---
-mlaskin/mlaskin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+A stylus-first desktop app (Electron + React) for practicing Algebra 2 and Geometry with an input tablet.
+
+### What’s in here
+
+- **Input mode**: shows pen pressure/tilt/buttons as reported by Pointer Events.
+- **Algebra mode**: graph simple equations and tap to capture points.
+- **Geometry mode**: place points, create segments, and measure angles.
+
+### Run
+
+From `app/`:
+
+- `npm install`
+- `npm run dev:electron`
+
+You can also run just the renderer in a browser with `npm run dev`.
