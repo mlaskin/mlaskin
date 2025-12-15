@@ -1,0 +1,24 @@
+# Node
+node_modules/
+
+# Build output
+app/dist/
+app/.vite/
+
+# Electron packaging output
+app/out/
+app/release/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+
+# Crash dumps
+core
+core.*
+*.core
